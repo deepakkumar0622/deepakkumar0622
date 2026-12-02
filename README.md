@@ -1,58 +1,95 @@
-<h1 align="center">Hi 👋, I'm Deepak Kumar</h1>
-<h3 align="center">A passionate MERN developer from India</h3>
+# 👋 Hi, I'm Deepak Kumar
 
+### Full Stack Developer | MERN Stack | Java | Spring Boot | React
 
-- 🔭 I’m currently working on **Java Based products**
+I'm a Full Stack Developer from India with **2 years of experience** building real-world web and mobile applications. I enjoy developing scalable applications, designing intuitive user interfaces, and working across frontend and backend technologies.
 
-- 🌱 I’m currently learning **Back-End Technologies**
+- 💼 **Currently:** Junior Developer at Key Sparks Technologies
+- 💻 **Working with:** React.js, Next.js, Node.js, Java, Spring Boot & ASP.NET Core
+- 🌱 **Currently exploring:** Generative AI, Python & AI Engineering
+- 🚀 **Interested in:** Full Stack Development, Backend Engineering & GenAI
+- 👨‍💻 **Portfolio:** [deepak-portfolio-tan.vercel.app](https://deepak-portfolio-tan.vercel.app/)
+- 📫 **Email:** deepak.kumarr.dev@gmail.com
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://deepakkumar0622.github.io/portfolio-v1/)
+---
 
+### 🌐 Connect With Me
 
-
-- 📫 How to reach me **deepak.kumarr.dev@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="www.linkedin.com/in/deepak-kumar-dev22
-" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="deepak kumar r" height="30" width="40" /></a>
-<a href="https://instagram.com/mr_crazy_cruzz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mr_crazy_cruzz" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/deepak-kumar-dev22" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+</a>
+<a href="https://github.com/deepakkumar0622" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="40" />
+</a>
+<a href="https://instagram.com/mr_crazy_cruzz" target="_blank">
+<img src="https://skillicons.dev/icons?i=instagram" height="40" />
+</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3> 
-<p align="left">
-  <!-- Languages -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a>
-  
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a>
+---
 
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-</a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-</a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-</a>
-<a href="https://www.java.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/>
-</a>
+### 🛠️ Tech Stack & Tools
 
-  
-  
-  <!-- Tools -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a>
+**Frontend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs" />
 </p>
+
+**Backend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,dotnet" />
+</p>
+
+**Mobile Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,dart,reactnative" />
+</p>
+
+**Databases & Cloud**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,supabase" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma,azure" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+- **Cloud Chat** – Real-time cloud-first messaging application using Flutter, Firebase and Supabase.
+- **WorkTrack** – Employee attendance management application built with Next.js and ASP.NET Core, integrated with Microsoft Entra ID.
+- **Formula Builder** – Perfume formula management and development platform built using Next.js, React and TypeScript.
+- **DevGym** – Developer learning and coding practice platform.
+
+---
+
+### 📊 GitHub Statistics
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=deepakkumar0622&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakkumar0622&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakkumar0622&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 💡 A Little More About Me
+
+- 🔨 I love turning ideas into real-world applications.
+- 🧩 I enjoy solving problems and exploring new technologies.
+- 🤖 Currently exploring the world of Generative AI.
+- 🎯 Always learning, building and improving.
+
+**"Build. Learn. Break. Fix. Repeat."** 🚀
