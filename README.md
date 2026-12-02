@@ -4,7 +4,7 @@
 
 I'm a Full Stack Developer from India with **2 years of experience** building real-world web and mobile applications. I enjoy developing scalable applications, designing intuitive user interfaces, and working across frontend and backend technologies.
 
-- 💼 **Currently:** Junior Developer at Key Sparks Technologies
+- 💼 **Currently:** Junior Developer at Coding Bees Technologies
 - 💻 **Working with:** React.js, Next.js, Node.js, Java, Spring Boot & ASP.NET Core
 - 🌱 **Currently exploring:** Generative AI, Python & AI Engineering
 - 🚀 **Interested in:** Full Stack Development, Backend Engineering & GenAI
